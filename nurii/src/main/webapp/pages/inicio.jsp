@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Taller Mecánico</title>
+    <title>El Rincón Del Pato</title>
     <link rel="stylesheet" href="../css/inicio.css" type="text/css">
     <link rel="stylesheet" href="../css/styles.css" type="text/css">
     <!-- Google Fonts -->
@@ -14,17 +14,13 @@
 </head>
 <body>
 
-<video autoplay loop muted id="video_background">
-    <source src="../videos/auto.mp4" type="video/mp4">
-</video>
-
 <%@ include file="header.jsp" %>
 <%@ include file="menu.jsp" %>
 
 <section id="inicio">
     <div class="container">
-        <h1>Bienvenidos a TecnoFix</h1>
-        <p>En TecnoFix, nos dedicamos a ofrecer los mejores servicios automotrices para mantener tu vehículo en perfecto estado. Con años de experiencia, garantizamos un servicio rápido y profesional.</p>
+        <h1>El Rincón Del Pato</h1>
+        <p>En El Rincón del Norte, te ofrecemos la auténtica gastronomía criolla del campo, con sabores tradicionales y platos preparados con pasión. Disfruta de una experiencia cálida.</p>
     </div>
 </section>
 
